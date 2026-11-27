@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE MOCK LAB – Where Every Sip Becomes a Celebration</title>
+  <meta name="description" content="THE MOCK LAB is a premium cocktail and mocktail event service brand operating across Karnataka, India. We craft handcrafted bar experiences for weddings, birthdays, corporate events and more." />
+  <meta property="og:title" content="THE MOCK LAB – Premium Cocktail & Mocktail Event Services" />
+  <meta property="og:description" content="Handcrafted cocktails and mocktails for your celebrations across Karnataka." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/logo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand" aria-label="THE MOCK LAB Home">
+        <div class="brand-emblem-wrap">
+          <img src="assets/images/logo.png" alt="THE MOCK LAB Official Logo" class="brand-emblem-img" />
+          <span class="emblem-neon-glow"></span>
+        </div>
+        <div class="brand-text-wrap">
+          <div class="brand-title">
+            <span class="brand-word">THE</span>
+            <span class="brand-word brand-mock">MOCK</span>
+            <span class="brand-word">LAB</span>
+          </div>
+          <span class="brand-tagline">Cocktail &amp; Mocktail Events</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"     class="nav-link">Home</a>
+        <a href="#about"    class="nav-link">About</a>
+        <a href="#menu"     class="nav-link">Menu</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery"  class="nav-link">Gallery</a>
+        <a href="#booking"  class="nav-link">Book Event</a>
+        <a href="#contact"  class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#booking" class="btn btn-nav">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-brand-header">
+      <div class="brand-emblem-wrap">
+        <img src="assets/images/logo.png" alt="THE MOCK LAB" class="brand-emblem-img" />
+        <span class="emblem-neon-glow"></span>
+      </div>
+      <div class="brand-text-wrap">
+        <div class="brand-title">
+          <span>THE</span> <span class="brand-mock">MOCK</span> <span>LAB</span>
+        </div>
+        <span class="brand-tagline">Where Every Sip Becomes a Celebration</span>
+      </div>
+    </div>
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu"><i class="ri-close-line"></i></button>
+    <nav>
+      <a href="#home"     class="mobile-link">Home</a>
+      <a href="#about"    class="mobile-link">About</a>
+      <a href="#menu"     class="mobile-link">Menu</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#gallery"  class="mobile-link">Gallery</a>
+      <a href="#booking"  class="mobile-link">Book Your Event</a>
+      <a href="#contact"  class="mobile-link">Contact</a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1600&q=80&auto=format&fit=crop"
+        alt="Handcrafted cocktails by THE MOCK LAB"
+        class="hero-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-brand-present reveal">
+        <div class="hero-brand-pill">
+          <span class="hero-neon-dot"></span>
+          <span class="hero-brand-label">THE MOCK LAB</span>
+          <span class="hero-brand-divider">✦</span>
+          <span class="hero-brand-subtitle">Crafted Beverage Experience</span>
+        </div>
+      </div>
+      <h1 class="hero-title reveal">
+        Where Every Sip<br />
+        <em>Becomes a Celebration.</em>
+      </h1>
+      <p class="hero-sub reveal">
+        Handcrafted cocktails &amp; mocktails for your most memorable events.<br />
+        Serving celebrations across <strong>Karnataka, India.</strong>
+      </p>
+      <div class="hero-ctas reveal">
+        <a href="#booking" class="btn btn-primary">Book Your Event</a>
+        <a href="#menu"    class="btn btn-outline">Explore Our Menu</a>
+      </div>
+      <div class="hero-scroll reveal">
+        <span>Scroll to discover</span>
+        <i class="ri-arrow-down-line"></i>
+      </div>
+    </div>
+
+    <!-- floating drink accents -->
+    <div class="hero-accent hero-accent--left"></div>
+    <div class="hero-accent hero-accent--right"></div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       ABOUT SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-images reveal">
+        <div class="about-img-main">
+          <img
+            src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=800&q=80&auto=format&fit=crop"
+            alt="Bartender crafting a drink at THE MOCK LAB"
+            loading="lazy"
+          />
+        </div>
+        <div class="about-img-accent">
+          <img
+            src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=600&q=80&auto=format&fit=crop"
+            alt="Beautiful cocktail presentation"
+            loading="lazy"
+          />
+          <div class="about-stat">
+            <span class="stat-num">200<sup>+</sup></span>
+            <span class="stat-label">Events Served</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title">A Beverage Experience<br /><em>Like No Other</em></h2>
+        <p class="about-lead">
+          THE MOCK LAB is a premium beverage experience brand dedicated to bringing
+          handcrafted cocktails, creative mocktails and memorable bar setups to
+          celebrations across Karnataka.
+        </p>
+        <p>
+          We believe every event deserves a drink menu as unique as the occasion itself.
+          From intimate birthday gatherings to grand wedding receptions, our skilled
+          mixologists bring flavour, flair and professionalism to your celebration —
+          no walk-in shop, just unforgettable experiences crafted entirely for you.
+        </p>
+        <ul class="about-pillars">
+          <li><i class="ri-flask-line"></i> Handcrafted Recipes</li>
+          <li><i class="ri-shield-star-line"></i> Premium Ingredients</li>
+          <li><i class="ri-map-pin-line"></i> Across Karnataka</li>
+          <li><i class="ri-customer-service-2-line"></i> White-Glove Service</li>
+        </ul>
+        <a href="#booking" class="btn btn-primary">Start Planning Your Event</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       MENU SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Crafted with Passion</span>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+        <p class="section-desc">
+          Every drink is handcrafted to elevate your event. Browse our categories and
+          enquire about custom creations for your celebration.
+        </p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="signature">Signature Cocktails</button>
+        <button class="tab-btn" data-tab="classic">Classic Cocktails</button>
+        <button class="tab-btn" data-tab="premium-mock">Premium Mocktails</button>
+        <button class="tab-btn" data-tab="fresh">Fresh Fruit Mocktails</button>
+        <button class="tab-btn" data-tab="custom">Customised Drinks</button>
+      </div>
+
+      <!-- Signature Cocktails -->
+      <div class="menu-grid active" id="tab-signature">
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80&auto=format&fit=crop" alt="Negroni Speciale" loading="lazy" />
+            <span class="drink-badge">House Favourite</span>
+          </div>
+          <div class="drink-info">
+            <h3>Negroni Speciale</h3>
+            <p>A bold twist on the Italian classic — campari, sweet vermouth, gin and a charred orange wheel.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1500021804447-2ca2eaaaabeb?w=600&q=80&auto=format&fit=crop" alt="Golden Hour Spritz" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Golden Hour Spritz</h3>
+            <p>Prosecco, elderflower liqueur, peach bitters and fresh mint — the perfect sunset cocktail.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587888637140-849a252c99b6?w=600&q=80&auto=format&fit=crop" alt="Smoky Mango Margarita" loading="lazy" />
+            <span class="drink-badge">Seasonal</span>
+          </div>
+          <div class="drink-info">
+            <h3>Smoky Mango Margarita</h3>
+            <p>Mezcal, fresh Alphonso mango, lime juice and a chilli-salt rim for a Karnataka summer in a glass.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=600&q=80&auto=format&fit=crop" alt="Spiced Old Fashioned" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Spiced Old Fashioned</h3>
+            <p>Whisky, house-made cardamom bitters, demerara and a large ice sphere — timeless elegance.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Classic Cocktails -->
+      <div class="menu-grid" id="tab-classic">
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546171753-97d7676e4602?w=600&q=80&auto=format&fit=crop" alt="Classic Mojito" loading="lazy" />
+            <span class="drink-badge">Most Loved</span>
+          </div>
+          <div class="drink-info">
+            <h3>Classic Mojito</h3>
+            <p>White rum, fresh lime, cane sugar, bruised mint and soda — refreshing and timeless.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560508180-03f285f67ded?w=600&q=80&auto=format&fit=crop" alt="Whisky Sour" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Whisky Sour</h3>
+            <p>Blended scotch, fresh lemon juice, sugar syrup and a silky egg-white foam.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80&auto=format&fit=crop" alt="Cosmopolitan" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Cosmopolitan</h3>
+            <p>Citrus vodka, Cointreau, cranberry juice and lime — pink, pretty and perfect for parties.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570598912132-0ba1dc952b7d?w=600&q=80&auto=format&fit=crop" alt="Long Island Iced Tea" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Long Island Iced Tea</h3>
+            <p>Vodka, rum, gin, tequila, triple sec, lemon and cola — the crowd pleaser of all time.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Premium Mocktails -->
+      <div class="menu-grid" id="tab-premium-mock">
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80&auto=format&fit=crop" alt="Rose Lemonade Fizz" loading="lazy" />
+            <span class="drink-badge">Bestseller</span>
+          </div>
+          <div class="drink-info">
+            <h3>Rose Lemonade Fizz</h3>
+            <p>Premium rose syrup, fresh lemon, sparkling water and dried rose petals for an elegant touch.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1529566652340-2c41a1eb6d19?w=600&q=80&auto=format&fit=crop" alt="Virgin Passion Cooler" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Virgin Passion Cooler</h3>
+            <p>Passionfruit purée, mango, ginger beer and fresh mint — tropical paradise, alcohol-free.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=600&q=80&auto=format&fit=crop" alt="Blueberry Thyme Smash" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Blueberry Thyme Smash</h3>
+            <p>Muddled blueberries, fresh thyme, honey syrup and sparkling water — herbaceous and refined.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80&auto=format&fit=crop" alt="Green Garden Detox" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Green Garden Detox</h3>
+            <p>Cucumber, basil, green apple, lime and coconut water — cool, clean and utterly refreshing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fresh Fruit Mocktails -->
+      <div class="menu-grid" id="tab-fresh">
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80&auto=format&fit=crop" alt="Tropical Sunrise" loading="lazy" />
+            <span class="drink-badge">Popular</span>
+          </div>
+          <div class="drink-info">
+            <h3>Tropical Sunrise</h3>
+            <p>Fresh pineapple, orange and mango juice layered for a stunning ombre sunrise effect.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?w=600&q=80&auto=format&fit=crop" alt="Watermelon Mint Refresher" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Watermelon Mint Refresher</h3>
+            <p>Freshly juiced watermelon, mint, lime and a pinch of black salt — summer in a glass.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?w=600&q=80&auto=format&fit=crop" alt="Strawberry Basil Lemonade" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Strawberry Basil Lemonade</h3>
+            <p>Muddled fresh strawberries, lemon juice, basil leaves and a honey glaze.</p>
+          </div>
+        </div>
+        <div class="drink-card reveal">
+          <div class="drink-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80&auto=format&fit=crop" alt="Pomegranate Ginger Sparkler" loading="lazy" />
+          </div>
+          <div class="drink-info">
+            <h3>Pomegranate Ginger Sparkler</h3>
+            <p>Fresh pomegranate juice, ginger syrup, lime and sparkling water — vibrant and zingy.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customised Drinks -->
+      <div class="menu-grid custom-tab" id="tab-custom">
+        <div class="custom-banner reveal">
+          <div class="custom-banner-icon"><i class="ri-flask-fill"></i></div>
+          <h3>Tailored to Your Celebration</h3>
+          <p>
+            Have a theme, a favourite flavour or a vision in mind? Our mixologists will
+            craft a bespoke signature drink menu exclusively for your event — matching
+            colours, themes and preferences perfectly.
+          </p>
+          <ul class="custom-list">
+            <li><i class="ri-checkbox-circle-line"></i> Personalised signature drink names</li>
+            <li><i class="ri-checkbox-circle-line"></i> Brand or theme-coloured drinks</li>
+            <li><i class="ri-checkbox-circle-line"></i> Dietary &amp; allergy-friendly options</li>
+            <li><i class="ri-checkbox-circle-line"></i> Seasonal &amp; local ingredient sourcing</li>
+            <li><i class="ri-checkbox-circle-line"></i> Both alcoholic &amp; non-alcoholic options</li>
+          </ul>
+          <a href="#booking" class="btn btn-primary">Request Custom Menu</a>
+        </div>
+      </div>
+
+      <div class="menu-cta reveal">
+        <p>Want the full menu for your event? Get in touch and we'll send you our complete drink list.</p>
+        <a href="#booking" class="btn btn-outline">Request Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SERVICES SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">We Come to You</span>
+        <h2 class="section-title">Events We <em>Specialise In</em></h2>
+        <p class="section-desc">
+          From intimate gatherings to grand celebrations — we bring the bar experience
+          to your venue, anywhere across Karnataka.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-heart-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80&auto=format&fit=crop" alt="Wedding bar service" loading="lazy" />
+          </div>
+          <h3>Weddings &amp; Engagements</h3>
+          <p>Premium bar experiences for your most cherished day — from cocktail hours to grand reception bars with curated wedding drink menus.</p>
+          <a href="#booking" class="service-link">Plan Your Wedding Bar <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-cake-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80&auto=format&fit=crop" alt="Birthday party cocktails" loading="lazy" />
+          </div>
+          <h3>Birthday Celebrations</h3>
+          <p>Make every birthday unforgettable with a custom birthday bar — themed cocktails, mocktails and a live mixologist performance.</p>
+          <a href="#booking" class="service-link">Plan Your Party <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-goblet-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80&auto=format&fit=crop" alt="Private party bar" loading="lazy" />
+          </div>
+          <h3>Private Parties</h3>
+          <p>House parties, poolside events and intimate soirées elevated with a professional bar setup and expertly crafted drinks.</p>
+          <a href="#booking" class="service-link">Book a Private Bar <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-briefcase-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80&auto=format&fit=crop" alt="Corporate event bar" loading="lazy" />
+          </div>
+          <h3>Corporate Events</h3>
+          <p>Impress clients and colleagues with a professional bar experience at product launches, team outings, award nights and conferences.</p>
+          <a href="#booking" class="service-link">Corporate Enquiry <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-graduation-cap-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80&auto=format&fit=crop" alt="College event drinks" loading="lazy" />
+          </div>
+          <h3>College Events</h3>
+          <p>Fun, vibrant mocktail and fresh-juice bars for college fests, farewell parties and cultural celebrations — 100% alcohol-free options available.</p>
+          <a href="#booking" class="service-link">Plan College Event <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="ri-calendar-event-line"></i></div>
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=600&q=80&auto=format&fit=crop" alt="Festival and special occasion" loading="lazy" />
+          </div>
+          <h3>Festivals &amp; Special Occasions</h3>
+          <p>Housewarming, Diwali, New Year's, religious milestones and more — we create the perfect bar experience for every occasion.</p>
+          <a href="#booking" class="service-link">Plan Your Event <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       GALLERY SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Our Work</span>
+        <h2 class="section-title">The <em>Experience</em> in Frame</h2>
+        <p class="section-desc">A glimpse into the events, bar setups and handcrafted drinks that define THE MOCK LAB.</p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-item--tall reveal">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&q=80&auto=format&fit=crop" alt="Event bar setup" loading="lazy" />
+        <div class="gallery-hover"><span>Bar Setup</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=600&q=80&auto=format&fit=crop" alt="Cocktail craft" loading="lazy" />
+        <div class="gallery-hover"><span>Craft in Action</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80&auto=format&fit=crop" alt="Mocktail presentation" loading="lazy" />
+        <div class="gallery-hover"><span>Premium Mocktail</span></div>
+      </div>
+      <div class="gallery-item gallery-item--wide reveal">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1000&q=80&auto=format&fit=crop" alt="Wedding bar" loading="lazy" />
+        <div class="gallery-hover"><span>Wedding Reception</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1570598912132-0ba1dc952b7d?w=600&q=80&auto=format&fit=crop" alt="Cocktail collection" loading="lazy" />
+        <div class="gallery-hover"><span>Cocktail Collection</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80&auto=format&fit=crop" alt="Fruit mocktail" loading="lazy" />
+        <div class="gallery-hover"><span>Fresh Mocktails</span></div>
+      </div>
+      <div class="gallery-item gallery-item--tall reveal">
+        <img src="https://images.unsplash.com/photo-1587888637140-849a252c99b6?w=800&q=80&auto=format&fit=crop" alt="Signature drink" loading="lazy" />
+        <div class="gallery-hover"><span>Signature Creation</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=600&q=80&auto=format&fit=crop" alt="Purple cocktail" loading="lazy" />
+        <div class="gallery-hover"><span>Premium Craft</span></div>
+      </div>
+    </div>
+
+    <div class="gallery-cta reveal">
+      <p>Follow us on Instagram for more event highlights</p>
+      <a href="https://www.instagram.com/_themocklab_/?hl=en#" target="_blank" rel="noopener" class="btn btn-outline">
+        <i class="ri-instagram-line"></i> @_themocklab_
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       BOOKING / ENQUIRY SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section booking" id="booking">
+    <div class="booking-bg">
+      <img src="https://images.unsplash.com/photo-1500021804447-2ca2eaaaabeb?w=1600&q=80&auto=format&fit=crop" alt="Event bar background" loading="lazy" />
+      <div class="booking-overlay"></div>
+    </div>
+    <div class="container booking-container">
+      <div class="booking-intro reveal">
+        <span class="section-eyebrow light">Ready to celebrate?</span>
+        <h2 class="section-title light">Book Your <em>Event</em></h2>
+        <p class="light">
+          Fill in the form below and we will get back to you on WhatsApp within 24 hours
+          with a tailored drink menu and a quote for your event.
+        </p>
+        <div class="booking-highlights">
+          <div class="bh-item"><i class="ri-whatsapp-line"></i><span>WhatsApp Response</span></div>
+          <div class="bh-item"><i class="ri-time-line"></i><span>Within 24 Hours</span></div>
+          <div class="bh-item"><i class="ri-map-pin-line"></i><span>Across Karnataka</span></div>
+        </div>
+      </div>
+
+      <form class="booking-form reveal" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName">Your Name *</label>
+            <input type="text" id="clientName" name="clientName" placeholder="e.g. Arjun Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="clientPhone">WhatsApp / Phone Number *</label>
+            <input type="tel" id="clientPhone" name="clientPhone" placeholder="e.g. +91 84314 36015" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="eventDate">Event Date *</label>
+            <input type="date" id="eventDate" name="eventDate" required />
+          </div>
+          <div class="form-group">
+            <label for="guestCount">Number of Guests *</label>
+            <input type="number" id="guestCount" name="guestCount" placeholder="e.g. 150" min="1" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="eventType">Event Type *</label>
+            <select id="eventType" name="eventType" required>
+              <option value="" disabled selected>Select event type</option>
+              <option value="Wedding">Wedding</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Birthday Party">Birthday Party</option>
+              <option value="Private Party">Private Party</option>
+              <option value="Corporate Event">Corporate Event</option>
+              <option value="College Event">College Event</option>
+              <option value="Festival / Occasion">Festival / Occasion</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="eventLocation">Event Location *</label>
+            <input type="text" id="eventLocation" name="eventLocation" placeholder="City / Venue, Karnataka" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="drinkPref">Cocktail / Mocktail Requirements *</label>
+          <select id="drinkPref" name="drinkPref" required>
+            <option value="" disabled selected>What would you like?</option>
+            <option value="Cocktails only">Cocktails only</option>
+            <option value="Mocktails only">Mocktails only</option>
+            <option value="Both Cocktails &amp; Mocktails">Both Cocktails &amp; Mocktails</option>
+            <option value="Custom / Not sure yet">Custom / Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Additional Message / Special Requests</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your theme, any preferences, or special requests…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="ri-whatsapp-line"></i> Send Enquiry via WhatsApp
+        </button>
+        <p class="form-note">Your details will open a pre-filled WhatsApp message to our team.</p>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h2 class="section-title">Let's Talk<br /><em>Celebrations</em></h2>
+        <p>
+          Have questions? Ready to get a quote? Our team is here to help you create
+          the perfect drink experience for your event across Karnataka.
+        </p>
+
+        <div class="contact-cards">
+          <a href="https://wa.me/918431436015" target="_blank" rel="noopener" class="contact-card whatsapp-card">
+            <i class="ri-whatsapp-line"></i>
+            <div>
+              <strong>WhatsApp Us</strong>
+              <span>+91 84314 36015</span>
+            </div>
+          </a>
+
+          <a href="tel:+918431436015" class="contact-card">
+            <i class="ri-phone-line"></i>
+            <div>
+              <strong>Call Us (Primary)</strong>
+              <span>+91 84314 36015</span>
+            </div>
+          </a>
+
+          <a href="tel:+919008805396" class="contact-card">
+            <i class="ri-phone-line"></i>
+            <div>
+              <strong>Call Us (Alternate)</strong>
+              <span>+91 90088 05396</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/_themocklab_/?hl=en#" target="_blank" rel="noopener" class="contact-card">
+            <i class="ri-instagram-line"></i>
+            <div>
+              <strong>Follow on Instagram</strong>
+              <span>@_themocklab_</span>
+            </div>
+          </a>
+
+          <div class="contact-card no-link">
+            <i class="ri-map-pin-line"></i>
+            <div>
+              <strong>Service Area</strong>
+              <span>Across Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <h3>Send a Quick Message</h3>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="cName">Name *</label>
+            <input type="text" id="cName" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="cPhone">Phone *</label>
+            <input type="tel" id="cPhone" placeholder="+91 84314 36015" required />
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message *</label>
+            <textarea id="cMsg" rows="4" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="ri-send-plane-line"></i> Send Message via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-brand-header" aria-label="THE MOCK LAB">
+            <div class="brand-emblem-wrap footer-emblem">
+              <img src="assets/images/logo.png" alt="THE MOCK LAB Official Logo" class="brand-emblem-img" />
+              <span class="emblem-neon-glow"></span>
+            </div>
+            <div class="brand-text-wrap">
+              <div class="brand-title footer-title">
+                <span class="brand-word">THE</span>
+                <span class="brand-word brand-mock">MOCK</span>
+                <span class="brand-word">LAB</span>
+              </div>
+              <span class="brand-tagline footer-sub">Cocktail &amp; Mocktail Events</span>
+            </div>
+          </a>
+          <p class="footer-tagline"><em>Where Every Sip Becomes a Celebration.</em></p>
+          <p class="footer-desc">Premium cocktail &amp; mocktail event services crafted for your most memorable celebrations across Karnataka, India.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/_themocklab_/?hl=en#" target="_blank" rel="noopener" aria-label="Instagram @_themocklab_"><i class="ri-instagram-line"></i></a>
+            <a href="https://wa.me/918431436015" target="_blank" rel="noopener" aria-label="WhatsApp +91 84314 36015"><i class="ri-whatsapp-line"></i></a>
+            <a href="tel:+918431436015" aria-label="Call +91 84314 36015"><i class="ri-phone-line"></i></a>
+            <a href="tel:+919008805396" aria-label="Call +91 90088 05396"><i class="ri-phone-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking">Book Event</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-services">
+          <h4>Events We Serve</h4>
+          <ul>
+            <li>Weddings &amp; Engagements</li>
+            <li>Birthday Celebrations</li>
+            <li>Private Parties</li>
+            <li>Corporate Events</li>
+            <li>College Events</li>
+            <li>Festivals &amp; Occasions</li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Quick Contact</h4>
+          <a href="https://wa.me/918431436015" target="_blank" rel="noopener" class="footer-wa-btn">
+            <i class="ri-whatsapp-line"></i> Chat on WhatsApp
+          </a>
+          <p class="footer-area"><i class="ri-phone-line"></i> <a href="tel:+918431436015">+91 84314 36015</a></p>
+          <p class="footer-area"><i class="ri-phone-fill"></i> <a href="tel:+919008805396">+91 90088 05396</a></p>
+          <p class="footer-area"><i class="ri-map-pin-line"></i> Serving across Karnataka, India</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> THE MOCK LAB. All rights reserved.</p>
+        <p>Handcrafted with love in Karnataka, India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918431436015?text=Hi%20THE%20MOCK%20LAB!%20I%27d%20like%20to%20enquire%20about%20your%20cocktail%20and%20mocktail%20event%20services." target="_blank" rel="noopener" class="float-wa" aria-label="Chat on WhatsApp">
+    <i class="ri-whatsapp-line"></i>
+    <span class="float-wa-tooltip">Chat with us!</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
